@@ -1,0 +1,501 @@
+Brand,Appliance_Type,Energy_Rating,Year,Price_INR,Units Sold,City,Total Revenue
+Haier,Television,5 Star,2012,101186,1934,Mumbai,195693724
+IFB,Television,3 Star,2014,149612,92,Hyderabad,13764304
+Bosch,Refrigerator,5 Star,2013,109768,303,Chennai,33259704
+Haier,Air Conditioner,3 Star,2012,53846,3251,Bangalore,175053346
+Whirlpool,Washing Machine,4 Star,2019,87932,1133,Hyderabad,99626956
+Panasonic,Refrigerator,5 Star,2022,35411,2760,Mumbai,97734360
+Bosch,Washing Machine,3 Star,2014,90797,2564,Mumbai,232803508
+Bosch,Washing Machine,3 Star,2020,64307,2384,Delhi,153307888
+Haier,Air Conditioner,5 Star,2017,146165,3108,Hyderabad,454280820
+Samsung,Washing Machine,4 Star,2020,34042,1590,Delhi,54126780
+Whirlpool,Washing Machine,4 Star,2025,64930,3588,Chennai,232968840
+Haier,Air Conditioner,4 Star,2013,109883,2003,Pune,220095649
+Whirlpool,Washing Machine,3 Star,2010,45756,2875,Pune,131548500
+Whirlpool,Washing Machine,3 Star,2020,65268,2442,Pune,159384456
+Panasonic,Washing Machine,3 Star,2016,60901,691,Hyderabad,42082591
+Bosch,Refrigerator,3 Star,2017,111986,2479,Pune,277613294
+IFB,Refrigerator,4 Star,2012,140386,3900,Chennai,547505400
+Panasonic,Refrigerator,5 Star,2015,17626,739,Delhi,13025614
+Panasonic,Air Conditioner,3 Star,2011,24857,1326,Hyderabad,32960382
+Whirlpool,Television,3 Star,2016,145052,2000,Delhi,290104000
+Godrej,Washing Machine,4 Star,2024,38431,1129,Hyderabad,43388599
+Bosch,Washing Machine,5 Star,2017,96976,1536,Delhi,148955136
+Samsung,Air Conditioner,5 Star,2015,94711,506,Mumbai,47923766
+Panasonic,Washing Machine,4 Star,2015,38385,1032,Delhi,39613320
+IFB,Refrigerator,4 Star,2014,30639,2180,Pune,66793020
+Godrej,Television,5 Star,2017,97530,1172,Mumbai,114305160
+Godrej,Microwave,3 Star,2010,33563,198,Delhi,6645474
+Samsung,Washing Machine,5 Star,2019,127672,1402,Hyderabad,178996144
+Panasonic,Refrigerator,4 Star,2013,148848,1229,Hyderabad,182934192
+IFB,Microwave,3 Star,2024,94970,239,Hyderabad,22697830
+Bosch,Television,3 Star,2013,97553,3615,Bangalore,352654095
+LG,Microwave,4 Star,2012,94879,932,Chennai,88427228
+IFB,Refrigerator,4 Star,2012,148727,2360,Hyderabad,350995720
+Samsung,Microwave,4 Star,2013,56859,3201,Mumbai,182005659
+Godrej,Air Conditioner,5 Star,2020,64098,449,Hyderabad,28780002
+Bosch,Microwave,5 Star,2010,134413,2861,Bangalore,384555593
+IFB,Washing Machine,3 Star,2023,12526,658,Pune,8242108
+LG,Washing Machine,4 Star,2020,80760,3381,Mumbai,273049560
+LG,Air Conditioner,3 Star,2022,59837,1845,Bangalore,110399265
+Whirlpool,Refrigerator,3 Star,2020,23536,1688,Pune,39728768
+Whirlpool,Washing Machine,3 Star,2011,40541,1625,Kolkata,65879125
+Haier,Television,3 Star,2018,91083,2882,Kolkata,262501206
+Samsung,Washing Machine,4 Star,2019,46531,2198,Mumbai,102275138
+Panasonic,Washing Machine,3 Star,2011,20712,1432,Delhi,29659584
+IFB,Refrigerator,4 Star,2014,116101,1453,Chennai,168694753
+IFB,Microwave,4 Star,2018,77455,869,Chennai,67308395
+Panasonic,Washing Machine,5 Star,2018,86744,3342,Bangalore,289898448
+Haier,Air Conditioner,4 Star,2017,141749,869,Pune,123179881
+Godrej,Microwave,5 Star,2010,17109,469,Chennai,8024121
+Godrej,Television,4 Star,2010,61268,173,Pune,10599364
+Haier,Refrigerator,4 Star,2018,66615,471,Pune,31375665
+Godrej,Television,4 Star,2022,94503,3352,Bangalore,316774056
+Whirlpool,Microwave,5 Star,2020,97708,3811,Bangalore,372365188
+IFB,Microwave,5 Star,2017,114471,3184,Bangalore,364475664
+Haier,Microwave,3 Star,2019,95309,1558,Chennai,148491422
+IFB,Television,5 Star,2018,138446,3749,Kolkata,519034054
+Panasonic,Microwave,5 Star,2016,118661,3824,Bangalore,453759664
+LG,Television,5 Star,2012,18154,1647,Chennai,29899638
+Whirlpool,Microwave,5 Star,2012,76288,817,Bangalore,62327296
+Bosch,Air Conditioner,3 Star,2011,63195,2094,Hyderabad,132330330
+Whirlpool,Microwave,5 Star,2014,32581,2580,Pune,84058980
+Haier,Television,4 Star,2021,42087,2616,Bangalore,110099592
+Bosch,Washing Machine,4 Star,2021,81298,2252,Mumbai,183083096
+LG,Microwave,5 Star,2012,58167,2189,Pune,127327563
+Haier,Washing Machine,5 Star,2023,51499,3079,Pune,158565421
+Samsung,Air Conditioner,4 Star,2015,137816,1599,Bangalore,220367784
+IFB,Refrigerator,4 Star,2011,108347,2552,Kolkata,276501544
+LG,Air Conditioner,3 Star,2021,60787,1814,Delhi,110267618
+IFB,Microwave,4 Star,2012,47488,2094,Kolkata,99439872
+Godrej,Washing Machine,4 Star,2014,86441,2695,Bangalore,232958495
+Samsung,Washing Machine,5 Star,2021,34431,3766,Pune,129667146
+Samsung,Television,4 Star,2020,73681,559,Mumbai,41187679
+LG,Washing Machine,3 Star,2020,134720,1256,Pune,169208320
+Samsung,Television,4 Star,2010,61153,435,Kolkata,26601555
+Bosch,Refrigerator,5 Star,2022,18368,1647,Mumbai,30252096
+Samsung,Microwave,5 Star,2010,124360,3852,Chennai,479034720
+IFB,Television,4 Star,2019,124755,2502,Hyderabad,312137010
+IFB,Refrigerator,5 Star,2018,68985,2343,Pune,161631855
+Haier,Washing Machine,3 Star,2016,62069,791,Bangalore,49096579
+IFB,Washing Machine,3 Star,2010,64326,3712,Chennai,238778112
+Haier,Refrigerator,4 Star,2024,120737,2758,Hyderabad,332992646
+IFB,Washing Machine,4 Star,2021,62861,2747,Bangalore,172679167
+Bosch,Refrigerator,4 Star,2023,87897,3592,Delhi,315726024
+Panasonic,Television,5 Star,2025,139118,3947,Bangalore,549098746
+Haier,Television,3 Star,2017,80577,1961,Mumbai,158011497
+Whirlpool,Refrigerator,3 Star,2012,21078,1496,Mumbai,31532688
+Godrej,Television,5 Star,2017,74768,950,Delhi,71029600
+LG,Television,3 Star,2024,63047,2162,Chennai,136307614
+IFB,Television,4 Star,2014,83626,3134,Hyderabad,262083884
+Samsung,Air Conditioner,4 Star,2010,69660,2310,Bangalore,160914600
+Panasonic,Microwave,4 Star,2016,144997,2059,Mumbai,298548823
+IFB,Washing Machine,3 Star,2014,129832,291,Chennai,37781112
+Samsung,Air Conditioner,4 Star,2015,142406,2590,Delhi,368831540
+Godrej,Television,5 Star,2025,137150,3334,Kolkata,457258100
+Godrej,Refrigerator,5 Star,2015,45320,3814,Pune,172850480
+Godrej,Television,3 Star,2017,76881,2435,Kolkata,187205235
+Samsung,Microwave,5 Star,2018,102827,2070,Kolkata,212851890
+IFB,Television,5 Star,2011,114215,222,Mumbai,25355730
+Godrej,Refrigerator,3 Star,2018,146461,721,Delhi,105598381
+Bosch,Microwave,4 Star,2021,73550,213,Bangalore,15666150
+Haier,Television,4 Star,2024,36826,514,Kolkata,18928564
+Samsung,Microwave,4 Star,2020,112734,3092,Kolkata,348573528
+Samsung,Washing Machine,3 Star,2019,110511,546,Hyderabad,60339006
+IFB,Washing Machine,5 Star,2018,23653,749,Mumbai,17716097
+Samsung,Television,4 Star,2022,93941,2492,Mumbai,234100972
+Samsung,Microwave,4 Star,2019,45662,752,Bangalore,34337824
+Godrej,Refrigerator,3 Star,2024,110818,1990,Pune,220527820
+IFB,Television,4 Star,2025,107081,2405,Chennai,257529805
+Godrej,Washing Machine,3 Star,2019,48877,1841,Hyderabad,89982557
+Haier,Washing Machine,5 Star,2025,123562,232,Mumbai,28666384
+Panasonic,Television,3 Star,2016,84715,678,Hyderabad,57436770
+Haier,Microwave,3 Star,2010,122091,3915,Mumbai,477986265
+Panasonic,Washing Machine,3 Star,2016,144632,2607,Hyderabad,377055624
+Godrej,Microwave,3 Star,2019,91148,1781,Delhi,162334588
+Haier,Washing Machine,5 Star,2014,95186,595,Kolkata,56635670
+IFB,Washing Machine,5 Star,2015,135629,1637,Mumbai,222024673
+LG,Air Conditioner,4 Star,2019,82316,673,Hyderabad,55398668
+Godrej,Washing Machine,5 Star,2016,40380,3885,Chennai,156876300
+Panasonic,Refrigerator,5 Star,2023,122198,643,Delhi,78573314
+Bosch,Television,4 Star,2024,14356,793,Delhi,11384308
+Panasonic,Television,5 Star,2014,82326,3348,Chennai,275627448
+Bosch,Microwave,3 Star,2016,104447,1818,Hyderabad,189884646
+Samsung,Washing Machine,3 Star,2018,126994,3854,Bangalore,489434876
+Haier,Refrigerator,4 Star,2012,32049,1509,Chennai,48361941
+Bosch,Microwave,4 Star,2025,117361,1998,Hyderabad,234487278
+Panasonic,Air Conditioner,4 Star,2017,28082,3543,Chennai,99494526
+Samsung,Microwave,3 Star,2011,12661,2651,Chennai,33564311
+LG,Microwave,5 Star,2020,14920,2118,Mumbai,31600560
+IFB,Washing Machine,3 Star,2016,91561,2651,Hyderabad,242728211
+IFB,Air Conditioner,4 Star,2022,20946,2494,Bangalore,52239324
+IFB,Microwave,5 Star,2011,28309,2722,Kolkata,77057098
+Bosch,Refrigerator,5 Star,2024,67230,154,Mumbai,10353420
+LG,Refrigerator,3 Star,2023,123822,2289,Chennai,283428558
+Bosch,Television,4 Star,2013,124340,66,Kolkata,8206440
+Haier,Air Conditioner,3 Star,2016,71321,3241,Pune,231151361
+Bosch,Air Conditioner,5 Star,2012,144028,442,Kolkata,63660376
+LG,Television,3 Star,2011,86131,474,Chennai,40826094
+LG,Microwave,3 Star,2020,37963,2226,Chennai,84505638
+Haier,Air Conditioner,4 Star,2019,113757,3251,Hyderabad,369824007
+LG,Refrigerator,4 Star,2016,111259,621,Hyderabad,69091839
+Panasonic,Refrigerator,5 Star,2010,51063,3681,Mumbai,187962903
+LG,Washing Machine,3 Star,2023,126225,2126,Bangalore,268354350
+IFB,Air Conditioner,3 Star,2024,128400,1170,Mumbai,150228000
+Panasonic,Microwave,3 Star,2017,92818,3131,Delhi,290613158
+Panasonic,Television,5 Star,2012,16703,291,Chennai,4860573
+Haier,Television,5 Star,2021,84099,3947,Kolkata,331938753
+Whirlpool,Microwave,4 Star,2021,43585,2329,Pune,101509465
+Whirlpool,Washing Machine,4 Star,2022,55585,838,Chennai,46580230
+LG,Television,4 Star,2011,38958,3405,Chennai,132651990
+Panasonic,Air Conditioner,3 Star,2012,38017,764,Mumbai,29044988
+Whirlpool,Washing Machine,3 Star,2014,136677,808,Pune,110435016
+Whirlpool,Air Conditioner,4 Star,2020,41426,2899,Pune,120093974
+LG,Refrigerator,3 Star,2017,29778,825,Pune,24566850
+Whirlpool,Washing Machine,4 Star,2019,54229,2823,Mumbai,153088467
+Bosch,Television,5 Star,2016,98652,2297,Chennai,226603644
+Samsung,Washing Machine,4 Star,2016,140267,3042,Mumbai,426692214
+Haier,Washing Machine,5 Star,2021,138503,128,Hyderabad,17728384
+Samsung,Washing Machine,3 Star,2016,96878,3053,Hyderabad,295768534
+LG,Washing Machine,4 Star,2024,69056,3976,Mumbai,274566656
+IFB,Air Conditioner,3 Star,2017,31975,905,Pune,28937375
+Haier,Refrigerator,5 Star,2010,100397,3294,Chennai,330707718
+LG,Microwave,5 Star,2013,45142,2564,Mumbai,115744088
+Panasonic,Washing Machine,5 Star,2022,38916,2678,Mumbai,104217048
+IFB,Television,3 Star,2015,76324,1489,Mumbai,113646436
+Samsung,Washing Machine,3 Star,2018,137932,3037,Delhi,418899484
+LG,Television,3 Star,2022,147720,2546,Hyderabad,376095120
+Panasonic,Air Conditioner,3 Star,2011,108059,2184,Kolkata,236000856
+Haier,Television,5 Star,2010,110317,2198,Pune,242476766
+Haier,Microwave,5 Star,2025,47046,1081,Bangalore,50856726
+Godrej,Refrigerator,4 Star,2022,113459,894,Kolkata,101432346
+Panasonic,Television,4 Star,2019,57893,3321,Pune,192262653
+Bosch,Television,3 Star,2021,113520,3626,Bangalore,411623520
+Whirlpool,Refrigerator,5 Star,2023,137818,136,Delhi,18743248
+IFB,Microwave,5 Star,2011,73272,2140,Mumbai,156802080
+Panasonic,Washing Machine,5 Star,2016,79649,3506,Delhi,279249394
+Godrej,Television,4 Star,2012,76674,3742,Delhi,286914108
+Whirlpool,Refrigerator,4 Star,2019,98475,3556,Kolkata,350177100
+Whirlpool,Air Conditioner,5 Star,2011,73367,457,Chennai,33528719
+LG,Refrigerator,5 Star,2023,133750,3604,Kolkata,482035000
+Whirlpool,Air Conditioner,5 Star,2020,130154,2761,Hyderabad,359355194
+Bosch,Microwave,4 Star,2016,56738,3138,Bangalore,178043844
+Haier,Washing Machine,5 Star,2022,45397,1718,Mumbai,77992046
+Godrej,Refrigerator,5 Star,2022,94189,197,Kolkata,18555233
+Whirlpool,Television,3 Star,2011,88367,2374,Bangalore,209783258
+LG,Microwave,3 Star,2025,132585,281,Pune,37256385
+Bosch,Refrigerator,4 Star,2025,88619,3947,Bangalore,349779193
+Samsung,Television,5 Star,2012,123453,2000,Pune,246906000
+Haier,Refrigerator,5 Star,2020,31816,415,Kolkata,13203640
+Haier,Air Conditioner,3 Star,2016,149348,3349,Hyderabad,500166452
+Godrej,Refrigerator,4 Star,2023,91530,1724,Kolkata,157797720
+Haier,Refrigerator,3 Star,2013,120856,485,Pune,58615160
+Whirlpool,Refrigerator,3 Star,2022,83635,448,Bangalore,37468480
+LG,Microwave,3 Star,2023,119803,1284,Bangalore,153827052
+Haier,Refrigerator,3 Star,2010,47946,1464,Pune,70192944
+Haier,Television,5 Star,2022,67204,2596,Delhi,174461584
+Samsung,Air Conditioner,5 Star,2023,27563,2637,Hyderabad,72683631
+Samsung,Air Conditioner,3 Star,2014,104324,612,Chennai,63846288
+IFB,Refrigerator,4 Star,2021,21847,3612,Mumbai,78911364
+Bosch,Microwave,4 Star,2018,38155,2539,Bangalore,96875545
+Whirlpool,Microwave,4 Star,2025,91671,1334,Mumbai,122289114
+Haier,Television,4 Star,2017,128891,822,Chennai,105948402
+Panasonic,Refrigerator,3 Star,2021,95310,2447,Kolkata,233223570
+Haier,Air Conditioner,5 Star,2024,143691,2087,Mumbai,299883117
+LG,Microwave,4 Star,2018,46707,3473,Chennai,162213411
+IFB,Refrigerator,3 Star,2019,93537,2617,Pune,244786329
+Bosch,Microwave,4 Star,2023,103155,1393,Delhi,143694915
+Panasonic,Microwave,4 Star,2018,12281,2235,Bangalore,27448035
+IFB,Air Conditioner,3 Star,2024,144130,1623,Chennai,233922990
+Godrej,Washing Machine,5 Star,2016,88260,3744,Mumbai,330445440
+Bosch,Television,5 Star,2013,76178,1041,Bangalore,79301298
+Haier,Television,3 Star,2014,45997,2465,Delhi,113382605
+Haier,Air Conditioner,5 Star,2010,131273,3341,Pune,438583093
+Bosch,Microwave,3 Star,2023,144311,3458,Kolkata,499027438
+Haier,Refrigerator,3 Star,2010,138945,1296,Bangalore,180072720
+Whirlpool,Microwave,3 Star,2012,57272,3769,Kolkata,215858168
+Bosch,Air Conditioner,5 Star,2022,101393,3889,Chennai,394317377
+IFB,Television,3 Star,2023,73212,409,Delhi,29943708
+Bosch,Microwave,4 Star,2017,132030,970,Mumbai,128069100
+Panasonic,Television,5 Star,2023,68503,2426,Delhi,166188278
+Haier,Refrigerator,5 Star,2011,149710,3059,Delhi,457962890
+Whirlpool,Television,5 Star,2013,18570,2560,Hyderabad,47539200
+Whirlpool,Television,5 Star,2011,80785,3043,Delhi,245828755
+Godrej,Washing Machine,4 Star,2023,21110,1012,Delhi,21363320
+IFB,Washing Machine,5 Star,2014,91141,3682,Bangalore,335581162
+Samsung,Washing Machine,5 Star,2018,24115,1877,Mumbai,45263855
+Samsung,Television,3 Star,2025,51062,3503,Bangalore,178870186
+Bosch,Air Conditioner,5 Star,2010,34911,2933,Bangalore,102393963
+Godrej,Television,4 Star,2014,116061,1663,Chennai,193009443
+LG,Air Conditioner,4 Star,2023,44556,1690,Bangalore,75299640
+Bosch,Air Conditioner,4 Star,2024,140335,2266,Hyderabad,317999110
+Godrej,Washing Machine,4 Star,2018,13969,266,Hyderabad,3715754
+IFB,Microwave,5 Star,2024,55753,427,Kolkata,23806531
+IFB,Refrigerator,5 Star,2010,147542,168,Chennai,24787056
+IFB,Washing Machine,4 Star,2018,133863,239,Kolkata,31993257
+IFB,Washing Machine,4 Star,2017,22225,2864,Kolkata,63652400
+IFB,Microwave,5 Star,2013,135008,419,Pune,56568352
+Godrej,Refrigerator,4 Star,2021,117823,1851,Mumbai,218090373
+Godrej,Television,3 Star,2020,25669,2246,Mumbai,57652574
+Whirlpool,Television,4 Star,2019,136398,3797,Bangalore,517903206
+Panasonic,Washing Machine,4 Star,2014,122677,701,Bangalore,85996577
+Samsung,Refrigerator,3 Star,2022,60320,1932,Pune,116538240
+Haier,Washing Machine,3 Star,2014,137354,1561,Bangalore,214409594
+IFB,Air Conditioner,5 Star,2020,100009,819,Mumbai,81907371
+LG,Washing Machine,5 Star,2021,40625,2471,Kolkata,100384375
+Haier,Washing Machine,3 Star,2015,36089,830,Delhi,29953870
+Godrej,Television,3 Star,2016,48487,1766,Hyderabad,85628042
+LG,Television,5 Star,2017,122448,2257,Delhi,276365136
+LG,Television,4 Star,2024,62138,2448,Delhi,152113824
+LG,Air Conditioner,3 Star,2023,66061,1361,Mumbai,89909021
+Whirlpool,Television,5 Star,2017,113376,3409,Delhi,386498784
+Godrej,Refrigerator,4 Star,2020,91134,2989,Pune,272399526
+LG,Microwave,3 Star,2023,59055,1299,Chennai,76712445
+IFB,Refrigerator,4 Star,2022,31508,572,Bangalore,18022576
+Bosch,Refrigerator,5 Star,2011,122169,571,Chennai,69758499
+LG,Television,3 Star,2018,20125,832,Kolkata,16744000
+Whirlpool,Microwave,4 Star,2016,48059,2370,Hyderabad,113899830
+Haier,Microwave,3 Star,2013,115409,985,Bangalore,113677865
+Godrej,Microwave,4 Star,2013,17704,3523,Delhi,62371192
+Panasonic,Air Conditioner,5 Star,2020,123279,2280,Hyderabad,281076120
+Whirlpool,Television,5 Star,2017,130516,1738,Bangalore,226836808
+LG,Microwave,3 Star,2013,126044,537,Pune,67685628
+Godrej,Air Conditioner,4 Star,2022,41165,1900,Pune,78213500
+Bosch,Washing Machine,3 Star,2024,79203,895,Pune,70886685
+LG,Washing Machine,3 Star,2015,16114,2221,Pune,35789194
+Whirlpool,Air Conditioner,4 Star,2014,48321,3082,Delhi,148925322
+Samsung,Air Conditioner,4 Star,2012,85297,3747,Chennai,319607859
+IFB,Television,4 Star,2022,108652,2887,Bangalore,313678324
+Panasonic,Television,5 Star,2023,111304,2511,Delhi,279484344
+Haier,Washing Machine,3 Star,2019,29772,2053,Pune,61121916
+Whirlpool,Microwave,3 Star,2020,115754,1798,Kolkata,208125692
+Godrej,Washing Machine,5 Star,2011,15712,3293,Chennai,51739616
+Panasonic,Microwave,4 Star,2018,144439,3409,Kolkata,492392551
+Panasonic,Microwave,5 Star,2019,127142,3556,Hyderabad,452116952
+Panasonic,Television,5 Star,2018,103736,735,Kolkata,76245960
+LG,Refrigerator,5 Star,2010,63924,2210,Hyderabad,141272040
+IFB,Refrigerator,3 Star,2019,15726,2985,Hyderabad,46942110
+LG,Air Conditioner,5 Star,2012,101152,2219,Pune,224456288
+Godrej,Television,3 Star,2017,39723,1617,Hyderabad,64232091
+LG,Microwave,3 Star,2015,138969,1295,Mumbai,179964855
+Samsung,Refrigerator,3 Star,2014,112494,3752,Bangalore,422077488
+IFB,Microwave,4 Star,2014,47643,88,Bangalore,4192584
+IFB,Refrigerator,3 Star,2015,115896,2594,Pune,300634224
+Godrej,Refrigerator,3 Star,2024,105680,829,Mumbai,87608720
+Haier,Refrigerator,4 Star,2016,108546,1306,Kolkata,141761076
+Samsung,Television,3 Star,2010,91973,3040,Delhi,279597920
+Whirlpool,Washing Machine,5 Star,2018,75449,3651,Kolkata,275464299
+LG,Microwave,5 Star,2012,121834,2246,Delhi,273639164
+Bosch,Television,3 Star,2013,37537,3518,Hyderabad,132055166
+LG,Television,4 Star,2019,89576,3119,Chennai,279387544
+Panasonic,Television,5 Star,2010,119522,2758,Delhi,329641676
+LG,Television,4 Star,2022,34612,3759,Chennai,130106508
+Whirlpool,Television,4 Star,2020,18471,1977,Bangalore,36517167
+LG,Air Conditioner,5 Star,2019,43348,351,Chennai,15215148
+Samsung,Microwave,4 Star,2012,13177,3481,Bangalore,45869137
+Samsung,Television,5 Star,2011,147832,2335,Mumbai,345187720
+IFB,Microwave,4 Star,2011,44779,696,Mumbai,31166184
+Godrej,Air Conditioner,5 Star,2023,33636,712,Pune,23948832
+Haier,Air Conditioner,3 Star,2010,93889,2333,Pune,219043037
+Bosch,Microwave,5 Star,2017,65551,1809,Hyderabad,118581759
+Panasonic,Refrigerator,5 Star,2012,58819,2300,Delhi,135283700
+LG,Washing Machine,5 Star,2025,85770,305,Hyderabad,26159850
+LG,Refrigerator,5 Star,2012,90714,647,Bangalore,58691958
+Whirlpool,Refrigerator,4 Star,2015,36596,711,Hyderabad,26019756
+Godrej,Refrigerator,3 Star,2022,76106,284,Chennai,21614104
+Samsung,Television,5 Star,2017,71182,1418,Bangalore,100936076
+Bosch,Air Conditioner,4 Star,2022,99163,2631,Pune,260897853
+IFB,Refrigerator,3 Star,2024,51310,2957,Mumbai,151723670
+Samsung,Air Conditioner,3 Star,2018,68088,3918,Pune,266768784
+Panasonic,Microwave,3 Star,2018,140803,3902,Delhi,549413306
+Godrej,Washing Machine,3 Star,2013,48914,3587,Bangalore,175454518
+Panasonic,Microwave,5 Star,2023,122350,819,Bangalore,100204650
+Haier,Microwave,5 Star,2014,57379,2638,Chennai,151365802
+IFB,Television,4 Star,2011,58413,262,Delhi,15304206
+Haier,Washing Machine,4 Star,2020,149084,512,Mumbai,76331008
+Whirlpool,Microwave,4 Star,2018,19151,2533,Kolkata,48509483
+Panasonic,Microwave,3 Star,2017,69716,332,Bangalore,23145712
+Whirlpool,Washing Machine,3 Star,2012,105747,3683,Bangalore,389466201
+LG,Washing Machine,5 Star,2020,133999,3728,Chennai,499548272
+Haier,Microwave,3 Star,2021,126793,1536,Hyderabad,194754048
+Godrej,Washing Machine,3 Star,2022,120177,1480,Mumbai,177861960
+Panasonic,Microwave,3 Star,2018,24289,137,Pune,3327593
+Bosch,Microwave,4 Star,2012,98365,1117,Delhi,109873705
+IFB,Television,4 Star,2018,126014,510,Bangalore,64267140
+Samsung,Refrigerator,5 Star,2011,84588,2375,Bangalore,200896500
+Godrej,Microwave,3 Star,2021,75646,3804,Pune,287757384
+Godrej,Air Conditioner,3 Star,2019,15654,2518,Mumbai,39416772
+Whirlpool,Refrigerator,5 Star,2018,30743,1774,Hyderabad,54538082
+Haier,Refrigerator,3 Star,2024,60368,1426,Bangalore,86084768
+Panasonic,Refrigerator,3 Star,2017,149513,2793,Mumbai,417589809
+Panasonic,Television,4 Star,2018,131735,564,Pune,74298540
+LG,Microwave,5 Star,2014,131891,752,Chennai,99182032
+LG,Television,5 Star,2020,119971,1703,Hyderabad,204310613
+IFB,Microwave,5 Star,2020,24149,2116,Delhi,51099284
+Whirlpool,Television,5 Star,2011,112102,72,Bangalore,8071344
+Godrej,Television,4 Star,2017,71189,2510,Mumbai,178684390
+Panasonic,Air Conditioner,4 Star,2021,83031,1103,Chennai,91583193
+Bosch,Television,3 Star,2024,54668,1880,Delhi,102775840
+Whirlpool,Washing Machine,3 Star,2015,100204,2205,Kolkata,220949820
+IFB,Air Conditioner,3 Star,2017,49384,3488,Mumbai,172251392
+IFB,Television,3 Star,2020,93929,1354,Mumbai,127179866
+Whirlpool,Refrigerator,4 Star,2014,139959,3249,Delhi,454726791
+IFB,Washing Machine,5 Star,2025,88153,3350,Chennai,295312550
+Whirlpool,Washing Machine,4 Star,2019,87388,1184,Kolkata,103467392
+Samsung,Washing Machine,3 Star,2011,43401,2233,Pune,96914433
+Whirlpool,Air Conditioner,4 Star,2015,131503,411,Chennai,54047733
+Haier,Television,5 Star,2014,139834,3307,Hyderabad,462431038
+Whirlpool,Television,5 Star,2021,46084,3777,Bangalore,174059268
+IFB,Refrigerator,4 Star,2025,122641,3705,Delhi,454384905
+Panasonic,Refrigerator,4 Star,2022,117111,2226,Pune,260689086
+Haier,Washing Machine,4 Star,2021,48041,1949,Kolkata,93631909
+IFB,Refrigerator,3 Star,2014,100920,1334,Delhi,134627280
+LG,Air Conditioner,4 Star,2022,77681,564,Delhi,43812084
+LG,Television,4 Star,2010,93571,498,Chennai,46598358
+Panasonic,Washing Machine,4 Star,2011,139556,1973,Bangalore,275343988
+Panasonic,Refrigerator,5 Star,2017,38160,3225,Hyderabad,123066000
+Haier,Air Conditioner,5 Star,2022,29633,1556,Mumbai,46108948
+Samsung,Air Conditioner,3 Star,2025,29014,1297,Mumbai,37631158
+Panasonic,Refrigerator,3 Star,2023,92532,1905,Delhi,176273460
+LG,Television,5 Star,2022,61104,923,Bangalore,56398992
+Whirlpool,Refrigerator,5 Star,2012,89231,3987,Kolkata,355763997
+IFB,Washing Machine,5 Star,2019,80388,3612,Kolkata,290361456
+LG,Refrigerator,4 Star,2012,28014,2570,Pune,71995980
+LG,Air Conditioner,4 Star,2017,104578,3131,Chennai,327433718
+Samsung,Refrigerator,5 Star,2017,52390,1478,Bangalore,77432420
+Haier,Television,4 Star,2011,35711,2399,Bangalore,85670689
+Haier,Microwave,4 Star,2017,103658,2328,Chennai,241315824
+Godrej,Refrigerator,3 Star,2020,69993,1804,Kolkata,126267372
+Samsung,Television,5 Star,2022,19421,972,Kolkata,18877212
+Whirlpool,Television,5 Star,2022,29727,3187,Kolkata,94739949
+Haier,Air Conditioner,4 Star,2010,124418,3034,Delhi,377484212
+IFB,Television,5 Star,2015,16358,2209,Bangalore,36134822
+Panasonic,Television,3 Star,2017,77108,1086,Mumbai,83739288
+Samsung,Television,3 Star,2012,106018,1466,Chennai,155422388
+Panasonic,Television,3 Star,2025,136457,2597,Kolkata,354378829
+LG,Washing Machine,5 Star,2017,43910,3029,Pune,133003390
+IFB,Washing Machine,5 Star,2021,138888,2695,Kolkata,374303160
+IFB,Air Conditioner,5 Star,2010,67754,2331,Kolkata,157934574
+LG,Refrigerator,5 Star,2020,121847,2699,Hyderabad,328865053
+Samsung,Television,5 Star,2020,50467,363,Delhi,18319521
+LG,Refrigerator,3 Star,2025,45893,2663,Chennai,122213059
+Panasonic,Refrigerator,4 Star,2018,88329,3133,Hyderabad,276734757
+Godrej,Air Conditioner,3 Star,2022,43007,2306,Hyderabad,99174142
+IFB,Television,5 Star,2020,66253,2047,Pune,135619891
+Bosch,Television,3 Star,2022,24323,1087,Bangalore,26439101
+Bosch,Microwave,5 Star,2018,123335,1706,Pune,210409510
+Panasonic,Refrigerator,5 Star,2014,124356,3539,Bangalore,440095884
+Whirlpool,Refrigerator,3 Star,2019,122944,3558,Bangalore,437434752
+Haier,Washing Machine,5 Star,2013,28456,3498,Chennai,99539088
+LG,Microwave,4 Star,2024,43367,3141,Kolkata,136215747
+LG,Washing Machine,5 Star,2020,66624,2684,Chennai,178818816
+Whirlpool,Washing Machine,4 Star,2015,80008,1828,Delhi,146254624
+Whirlpool,Washing Machine,4 Star,2021,137926,3856,Bangalore,531842656
+Panasonic,Air Conditioner,5 Star,2016,127395,1064,Hyderabad,135548280
+Panasonic,Air Conditioner,3 Star,2014,128492,1143,Kolkata,146866356
+Whirlpool,Washing Machine,4 Star,2020,84240,3945,Mumbai,332326800
+IFB,Microwave,3 Star,2022,76315,3332,Delhi,254281580
+Panasonic,Refrigerator,4 Star,2019,22756,1174,Chennai,26715544
+Godrej,Microwave,5 Star,2018,48378,747,Pune,36138366
+Panasonic,Television,5 Star,2012,147327,2229,Delhi,328391883
+LG,Air Conditioner,4 Star,2024,137703,3744,Delhi,515560032
+Panasonic,Refrigerator,5 Star,2016,68549,1454,Kolkata,99670246
+IFB,Refrigerator,4 Star,2019,85794,1205,Delhi,103381770
+Whirlpool,Television,5 Star,2019,57113,1093,Delhi,62424509
+LG,Television,3 Star,2025,86069,1979,Mumbai,170330551
+Panasonic,Washing Machine,5 Star,2020,148321,2633,Pune,390529193
+IFB,Air Conditioner,3 Star,2014,137541,1063,Pune,146206083
+Godrej,Air Conditioner,5 Star,2023,21686,276,Pune,5985336
+Panasonic,Microwave,3 Star,2016,65363,3275,Bangalore,214063825
+IFB,Washing Machine,5 Star,2024,109543,1878,Hyderabad,205721754
+Godrej,Washing Machine,3 Star,2011,143733,3863,Pune,555240579
+Whirlpool,Washing Machine,4 Star,2013,107673,1542,Delhi,166031766
+Panasonic,Washing Machine,4 Star,2011,54828,871,Delhi,47755188
+Godrej,Air Conditioner,3 Star,2023,60604,2073,Pune,125632092
+LG,Air Conditioner,5 Star,2022,22526,920,Kolkata,20723920
+Whirlpool,Washing Machine,3 Star,2022,80910,2502,Pune,202436820
+LG,Microwave,5 Star,2021,37592,2299,Delhi,86424008
+Bosch,Refrigerator,4 Star,2016,40982,2135,Bangalore,87496570
+Samsung,Refrigerator,5 Star,2011,12207,3039,Chennai,37097073
+Panasonic,Microwave,4 Star,2025,100733,1845,Chennai,185852385
+Godrej,Washing Machine,5 Star,2022,136982,237,Pune,32464734
+Samsung,Air Conditioner,5 Star,2023,80619,1130,Mumbai,91099470
+Samsung,Refrigerator,5 Star,2020,58479,990,Pune,57894210
+Godrej,Television,3 Star,2010,93437,3141,Kolkata,293485617
+Whirlpool,Television,3 Star,2018,110540,2370,Pune,261979800
+Panasonic,Microwave,4 Star,2010,84982,3240,Chennai,275341680
+Bosch,Washing Machine,4 Star,2017,114747,2680,Delhi,307521960
+LG,Refrigerator,3 Star,2024,60231,2613,Pune,157383603
+IFB,Washing Machine,4 Star,2011,41301,3342,Delhi,138027942
+LG,Refrigerator,3 Star,2021,30752,575,Delhi,17682400
+IFB,Microwave,5 Star,2025,110452,3636,Mumbai,401603472
+LG,Microwave,4 Star,2017,133237,3849,Delhi,512829213
+Godrej,Television,4 Star,2022,68273,3862,Chennai,263670326
+Bosch,Washing Machine,3 Star,2012,103878,385,Bangalore,39993030
+Panasonic,Television,4 Star,2025,16895,2795,Bangalore,47221525
+IFB,Washing Machine,4 Star,2015,131968,1128,Hyderabad,148859904
+Panasonic,Television,5 Star,2012,127700,2597,Kolkata,331636900
+Panasonic,Air Conditioner,4 Star,2023,88559,2997,Pune,265411323
+Panasonic,Air Conditioner,5 Star,2016,22699,2863,Kolkata,64987237
+Haier,Air Conditioner,3 Star,2019,21715,2633,Chennai,57175595
+Whirlpool,Air Conditioner,4 Star,2018,31169,211,Delhi,6576659
+LG,Refrigerator,5 Star,2025,130413,3791,Bangalore,494395683
+Panasonic,Air Conditioner,3 Star,2011,131264,643,Kolkata,84402752
+LG,Microwave,4 Star,2024,17782,1988,Chennai,35350616
+Panasonic,Microwave,3 Star,2021,136481,2256,Bangalore,307901136
+IFB,Refrigerator,4 Star,2021,47585,3309,Delhi,157458765
+Whirlpool,Air Conditioner,3 Star,2024,42682,109,Kolkata,4652338
+Whirlpool,Air Conditioner,3 Star,2023,141992,3012,Bangalore,427679904
+Godrej,Air Conditioner,5 Star,2014,96416,3938,Pune,379686208
+Haier,Television,3 Star,2022,139810,3440,Pune,480946400
+Godrej,Washing Machine,4 Star,2015,50067,1951,Hyderabad,97680717
+Godrej,Television,4 Star,2013,30073,2308,Hyderabad,69408484
+Godrej,Washing Machine,5 Star,2013,48035,455,Bangalore,21855925
+Godrej,Air Conditioner,4 Star,2025,102373,713,Chennai,72991949
+Godrej,Air Conditioner,4 Star,2013,95362,1182,Pune,112717884
+Bosch,Television,4 Star,2011,102517,1149,Chennai,117792033
+Whirlpool,Television,3 Star,2013,77450,591,Chennai,45772950
+Godrej,Washing Machine,3 Star,2020,22382,1387,Bangalore,31043834
+Panasonic,Microwave,4 Star,2025,147509,1047,Chennai,154441923
+Whirlpool,Washing Machine,5 Star,2010,73929,1190,Pune,87975510
+Whirlpool,Television,3 Star,2021,110864,3024,Delhi,335252736
+Samsung,Television,5 Star,2015,37169,917,Hyderabad,34083973
+Bosch,Refrigerator,4 Star,2010,99468,3825,Delhi,380465100
+Godrej,Television,4 Star,2019,46594,2116,Chennai,98592904
+LG,Refrigerator,3 Star,2015,57033,481,Delhi,27432873
+IFB,Microwave,4 Star,2010,75133,3806,Pune,285956198
+Haier,Washing Machine,3 Star,2015,85861,789,Pune,67744329
+Panasonic,Washing Machine,4 Star,2019,43750,1423,Chennai,62256250
+LG,Refrigerator,4 Star,2017,52461,232,Bangalore,12170952
+Bosch,Washing Machine,3 Star,2020,90222,2210,Delhi,199390620
+IFB,Television,3 Star,2011,124020,1256,Bangalore,155769120
+Bosch,Air Conditioner,3 Star,2011,36226,2578,Bangalore,93390628
+Panasonic,Refrigerator,4 Star,2023,18721,1219,Mumbai,22820899
+Whirlpool,Washing Machine,4 Star,2025,32609,880,Chennai,28695920
+IFB,Refrigerator,5 Star,2024,142513,1701,Hyderabad,242414613
+Whirlpool,Refrigerator,3 Star,2022,116211,1186,Pune,137826246
+Panasonic,Air Conditioner,4 Star,2021,148728,2860,Pune,425362080
+LG,Television,4 Star,2013,136865,525,Chennai,71854125
+Panasonic,Refrigerator,3 Star,2020,86520,2860,Kolkata,247447200
+LG,Washing Machine,5 Star,2012,76309,1376,Kolkata,105001184
+IFB,Microwave,3 Star,2013,41984,1020,Kolkata,42823680
+IFB,Refrigerator,5 Star,2022,130947,3946,Hyderabad,516716862
+Godrej,Refrigerator,4 Star,2021,17901,1069,Pune,19136169
+Bosch,Air Conditioner,5 Star,2016,43055,1191,Chennai,51278505
+Godrej,Television,4 Star,2022,126099,1886,Pune,237822714
+Bosch,Microwave,3 Star,2020,23138,210,Bangalore,4858980
+Godrej,Washing Machine,3 Star,2010,35429,2498,Delhi,88501642
+Whirlpool,Microwave,3 Star,2015,62200,247,Delhi,15363400
+IFB,Washing Machine,5 Star,2024,113268,1333,Pune,150986244
+LG,Television,4 Star,2024,29347,709,Mumbai,20807023
+Bosch,Washing Machine,3 Star,2025,43822,1825,Hyderabad,79975150
+Panasonic,Air Conditioner,3 Star,2012,52108,1120,Kolkata,58360960
+Bosch,Air Conditioner,4 Star,2020,140955,2060,Hyderabad,290367300
+LG,Air Conditioner,3 Star,2019,19967,448,Hyderabad,8945216
+Godrej,Air Conditioner,4 Star,2016,122719,1783,Bangalore,218807977
+Bosch,Microwave,4 Star,2019,23871,1632,Hyderabad,38957472
+Haier,Television,4 Star,2011,40179,2175,Delhi,87389325
+Whirlpool,Washing Machine,4 Star,2023,67099,2221,Bangalore,149026879
+IFB,Washing Machine,4 Star,2011,47262,124,Chennai,5860488
+LG,Air Conditioner,5 Star,2022,90213,3992,Hyderabad,360130296
+IFB,Air Conditioner,3 Star,2013,129407,2234,Hyderabad,289095238
